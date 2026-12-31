@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256" height="244" viewBox="0 0 256 244" font-family="Segoe UI, Arial, sans-serif" fill="#edf5ff">
+  <rect width="100%" height="100%" rx="14" fill="#17212e"/>
+  <g stroke-linecap="round" fill="none">
+    <rect x="32" y="19" width="192" height="93" rx="7" stroke="#536984"/>
+    <path stroke="#87dcff" stroke-width="3" d="M46 32h1m7 0h1m7 0h1M48 50l6 5-6 5m12 0h9"/>
+    <path stroke="#516780" stroke-width="4" d="M48 72h48m10 0h18M48 84h28m11 0h56M48 96h65"/>
+    <path stroke="#89defc" stroke-width="3" d="M137 64h12l6-12 8 33 9-46 9 34 6-9h21"/>
+  </g>
+  <path stroke="#304259" d="M16 130h224"/>
+  <text x="16" y="158" font-size="19" font-weight="700">LogWhisper</text>
+  <path stroke="#89defc" fill="none" stroke-width="2" d="M224 156l12-12m-11 0h11v11"/>
+  <text x="16" y="181" font-size="13" fill="#89defc">Python · CLI</text>
+  <text x="16" y="207" font-size="14" fill="#d3deea">Group recurring errors locally<tspan x="16" dy="19">without uploading your logs.</tspan></text>
+</svg>

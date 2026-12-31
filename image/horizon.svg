@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="168" viewBox="0 0 1080 168">
+  <title>Shuvam Mondal</title>
+  <rect width="1080" height="168" rx="12" fill="#18212b"/>
+  <text x="46" y="103" fill="#f3f6fa" font-family="Georgia, serif" font-size="60">Shuvam Mondal</text>
+  <g transform="translate(841 118) rotate(-18)" fill="none">
+    <g stroke="#495967" stroke-width="1.5">
+      <ellipse rx="327" ry="67"/>
+      <ellipse rx="281" ry="54"/>
+      <ellipse rx="235" ry="41"/>
+    </g>
+    <circle r="93" fill="#24313e" stroke="#8494a4" stroke-width="2"/>
+    <path d="M-93 0a93 93 0 0 1 186 0a93 64 0 0 0-186 0" fill="#8ddae9"/>
+    <path d="M-281 0a281 54 0 0 0 562 0" stroke="#8ddae9" stroke-width="2"/>
+    <circle cx="-224.8" cy="32.4" r="9" fill="#8ddae9"/>
+  </g>
+</svg>

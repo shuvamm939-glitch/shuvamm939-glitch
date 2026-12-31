@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256" height="244" viewBox="0 0 256 244" font-family="Segoe UI, Arial, sans-serif" fill="#edf5ff">
+  <rect width="100%" height="100%" rx="14" fill="#17212e"/>
+  <defs><radialGradient id="sun"><stop stop-color="#162235"/><stop offset=".89" stop-color="#234b69"/><stop offset="1" stop-color="#9deaff"/></radialGradient></defs>
+  <circle cx="128" cy="64" r="49" fill="url(#sun)"/>
+  <g fill="none" stroke="#87dcff" transform="rotate(-15 128 64)">
+    <ellipse cx="128" cy="64" rx="112" ry="19"/>
+    <ellipse cx="128" cy="64" rx="98" ry="12" opacity=".45"/>
+    <circle cx="225" cy="54.5" r="4" fill="#acebff"/>
+    <path d="M88 35C70 4 116 0 109 19M90 32C82 14 107 6 105 22"/>
+  </g>
+  <path stroke="#304259" d="M16 130h224"/>
+  <text x="16" y="158" font-size="19" font-weight="700">SOLARIS</text>
+  <path stroke="#89defc" fill="none" stroke-width="2" d="M224 156l12-12m-11 0h11v11"/>
+  <text x="16" y="181" font-size="13" fill="#89defc">Python · Flask · Three.js</text>
+  <text x="16" y="207" font-size="14" fill="#d3deea">Track solar flares and solar wind<tspan x="16" dy="19">with NASA and NOAA data.</tspan></text>
+</svg>
